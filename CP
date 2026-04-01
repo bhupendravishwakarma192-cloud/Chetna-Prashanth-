@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Wedding Invitation</title>
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial;
+      background: #fff0f5;
+    }
+    h1 { color: #d63384; }
+  </style>
+</head>
+<body>
+
+  <h1>Chetna ❤️ Prashanth</h1>
+  <h2>We invite you to our Reception</h2>
+
+  <p>📅 30 April 2026</p>
+  <p>⏰ 7 PM onwards</p>
+  <p>📍 Elegant Greens, Kolar road, Bhopal</p>
+
+</body>
+</html>
